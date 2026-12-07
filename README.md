@@ -8,7 +8,7 @@
 
 <br/><br/>
 
-<a href="https://kodelasanthoshprabhasportfolio1.vercel.app/"><img src="./badges/link-portfolio-v2.svg" alt="Portfolio" /></a> &nbsp; <a href="https://www.linkedin.com/in/prabhaskodela"><img src="./badges/link-linkedin-v2.svg" alt="LinkedIn" /></a> &nbsp; <a href="https://leetcode.com/u/SanthoshPrabhasKodela/"><img src="./badges/link-leetcode-v2.svg" alt="LeetCode" /></a> &nbsp; <a href="mailto:kodelasanthoshprabhas@gmail.com"><img src="./badges/link-gmail-v2.svg" alt="Gmail" /></a>
+<a href="https://kodelasanthoshprabhasportfolio1.vercel.app/"><img src="./badges/link-portfolio-v2.svg" alt="Portfolio" /></a> &nbsp; <a href="https://www.linkedin.com/in/prabhaskodela"><img src="./badges/link-linkedin-v2.svg" alt="LinkedIn" /></a> &nbsp; <a href="https://leetcode.com/u/SanthoshPrabhasKodela/"><img src="./badges/link-leetcode-v3.svg" alt="LeetCode" /></a> &nbsp; <a href="mailto:kodelasanthoshprabhas@gmail.com"><img src="./badges/link-gmail-v2.svg" alt="Gmail" /></a>
 
 </div>
 
@@ -22,7 +22,7 @@ I’m **Kodela Santhosh Prabhas**, a first-year B.Tech student studying **Comput
 
 <div align="center">
 
-<img src="./badges/skill-python-v2.svg" alt="Python" /> &nbsp; <img src="./badges/skill-html-v2.svg" alt="HTML" /> &nbsp; <img src="./badges/skill-css-v2.svg" alt="CSS" /> &nbsp; <img src="./badges/skill-javascript-v2.svg" alt="JavaScript" /> &nbsp; <img src="./badges/skill-node-v2.svg" alt="Node.js" />
+<img src="./badges/skill-python-v3.svg" alt="Python" /> &nbsp; <img src="./badges/skill-html-v3.svg" alt="HTML" /> &nbsp; <img src="./badges/skill-css-v3.svg" alt="CSS" /> &nbsp; <img src="./badges/skill-javascript-v3.svg" alt="JavaScript" /> &nbsp; <img src="./badges/skill-node-v3.svg" alt="Node.js" />
 
 </div>
 
