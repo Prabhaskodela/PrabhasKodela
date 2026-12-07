@@ -8,23 +8,51 @@
 
 <br/><br/>
 
-<a href="https://kodelasanthoshprabhasportfolio1.vercel.app/"><img src="./badges/link-portfolio-v2.svg" alt="Portfolio" /></a> &nbsp; <a href="https://www.linkedin.com/in/prabhaskodela"><img src="./badges/link-linkedin-v2.svg" alt="LinkedIn" /></a> &nbsp; <a href="https://leetcode.com/u/SanthoshPrabhasKodela/"><img src="./badges/link-leetcode-v3.svg" alt="LeetCode" /></a> &nbsp; <a href="mailto:kodelasanthoshprabhas@gmail.com"><img src="./badges/link-gmail-v2.svg" alt="Gmail" /></a>
+<table align="center">
+<tr>
+<td align="center"><a href="https://kodelasanthoshprabhasportfolio1.vercel.app/"><img src="./badges/link-portfolio-v2.svg" alt="Portfolio" /></a></td>
+<td align="center"><a href="https://www.linkedin.com/in/prabhaskodela"><img src="./badges/link-linkedin-v2.svg" alt="LinkedIn" /></a></td>
+<td align="center"><a href="https://leetcode.com/u/SanthoshPrabhasKodela/"><img src="./badges/link-leetcode-v3.svg" alt="LeetCode" /></a></td>
+<td align="center"><a href="mailto:kodelasanthoshprabhas@gmail.com"><img src="./badges/link-gmail-v2.svg" alt="Email" /></a></td>
+</tr>
+</table>
 
 </div>
 
 ---
 
+<table>
+<tr>
+<td width="60%" valign="top">
+
 ## ![About](./badges/heading-about-v2.svg)
 
 I’m **Kodela Santhosh Prabhas**, a first-year B.Tech student studying **Computer Science and Engineering at SRM AP**, focused on **AI and Future Technologies**. I’m developing my software foundation through web projects and problem-solving practice.
 
+</td>
+<td width="40%" valign="top">
+
+## ![Education](./badges/heading-education-v2.svg)
+
+**B.Tech · Computer Science and Engineering**  
+SRM AP · AI and Future Technologies  
+2026–2030
+
+</td>
+</tr>
+</table>
+
 ## ![Skills](./badges/heading-skills-v2.svg)
 
-<div align="center">
-
-<img src="./badges/skill-python-v3.svg" alt="Python" /> &nbsp; <img src="./badges/skill-html-v3.svg" alt="HTML" /> &nbsp; <img src="./badges/skill-css-v3.svg" alt="CSS" /> &nbsp; <img src="./badges/skill-javascript-v3.svg" alt="JavaScript" /> &nbsp; <img src="./badges/skill-node-v3.svg" alt="Node.js" />
-
-</div>
+<table align="center">
+<tr>
+<td align="center"><img src="./badges/skill-python-v3.svg" alt="Python" /></td>
+<td align="center"><img src="./badges/skill-html-v3.svg" alt="HTML" /></td>
+<td align="center"><img src="./badges/skill-css-v3.svg" alt="CSS" /></td>
+<td align="center"><img src="./badges/skill-javascript-v3.svg" alt="JavaScript" /></td>
+<td align="center"><img src="./badges/skill-node-v3.svg" alt="Node.js" /></td>
+</tr>
+</table>
 
 ## ![Featured projects](./badges/heading-projects-v2.svg)
 
@@ -52,11 +80,6 @@ A personal portfolio featuring the custom car welcome screen, selected work, and
 </td>
 </tr>
 </table>
-
-## ![Education](./badges/heading-education-v2.svg)
-
-**B.Tech · Computer Science and Engineering**  
-SRM AP · AI and Future Technologies · 2026–2030
 
 ## ![Problem-solving practice](./badges/heading-problem-solving-v2.svg)
 
