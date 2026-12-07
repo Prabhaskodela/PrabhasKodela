@@ -35,7 +35,7 @@
 </table>
 
 <table width="100%">
-<tr><td align="center">
+<tr><td width="100%" align="center">
 
 <h2><img src="./badges/heading-education-v2.svg" alt="Education" /></h2>
 
@@ -75,7 +75,7 @@ A personal portfolio featuring the custom car welcome screen, selected work, and
 </table>
 
 <table width="100%">
-<tr><td align="center">
+<tr><td width="100%" align="center">
 
 <h2><img src="./badges/heading-problem-solving-v2.svg" alt="Problem-solving practice" /></h2>
 
