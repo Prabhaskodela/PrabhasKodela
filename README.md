@@ -6,7 +6,7 @@
 
 **Computer Science student building practical software projects and strengthening development skills.**
 
-<br/><br/>
+<br/>
 
 <table align="center">
 <tr>
@@ -21,26 +21,13 @@
 
 ---
 
-<table>
-<tr>
-<td width="60%" valign="top">
+<div>
 
 ## ![About](./badges/heading-about-v2.svg)
 
 I’m **Kodela Santhosh Prabhas**, a first-year B.Tech student studying **Computer Science and Engineering at SRM AP**, focused on **AI and Future Technologies**. I’m developing my software foundation through web projects and problem-solving practice.
 
-</td>
-<td width="40%" valign="top">
-
-## ![Education](./badges/heading-education-v2.svg)
-
-**B.Tech · Computer Science and Engineering**  
-SRM AP · AI and Future Technologies  
-2026–2030
-
-</td>
-</tr>
-</table>
+</div>
 
 ## ![Skills](./badges/heading-skills-v2.svg)
 
@@ -53,6 +40,12 @@ SRM AP · AI and Future Technologies
 <td align="center"><img src="./badges/skill-node-v3.svg" alt="Node.js" /></td>
 </tr>
 </table>
+
+## ![Education](./badges/heading-education-v2.svg)
+
+**B.Tech · Computer Science and Engineering**  
+SRM AP · AI and Future Technologies · 2026–2030
+
 
 ## ![Featured projects](./badges/heading-projects-v2.svg)
 
