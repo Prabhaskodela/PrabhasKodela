@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="hero-career.svg" width="100%" alt="Kodela Santhosh Prabhas with a silver car illustration" />
+<img src="hero-career-v2.svg" width="100%" alt="Kodela Santhosh Prabhas with a silver car illustration" />
 
 <br/>
 
@@ -25,6 +25,7 @@ I’m **Kodela Santhosh Prabhas**, a first-year B.Tech student studying **Comput
 
 <div align="center">
 
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
 <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript" />
