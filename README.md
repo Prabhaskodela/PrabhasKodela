@@ -1,110 +1,84 @@
-<!-- ======================= HERO ======================= -->
+<!-- ===================================================================
+  Theme: dark monochrome + one red accent (mirrors the portfolio site)
+  Banner: assets/hero.svg  (keep the assets folder next to this README)
+=================================================================== -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=230&section=header&text=Santhosh%20Prabhas&fontSize=60&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Full%20Stack%20Developer%20%C2%B7%20Web%20%2B%20AI%2FML&descSize=20&descAlignY=60&descColor=22D3EE" width="100%" alt="Header" />
-
-<!-- Edit lines= to change the typing text (separate with ;) -->
 <a href="https://kodelasanthoshprabhasportfolio1.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=620&height=45&lines=Building+for+the+web+%E2%9A%A1;Curious+about+AI+%26+ML+%F0%9F%A4%96;Solving+problems+on+LeetCode+%F0%9F%A7%A9;Open+to+internships+%26+collabs+%E2%9C%A8" alt="Typing animation" />
+  <img src="assets/hero.svg" alt="Kodela Santhosh Prabhas — Welcome to my digital garage" width="100%" />
 </a>
 
-<br/><br/>
+<br/>
 
-<a href="https://kodelasanthoshprabhasportfolio1.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=22D3EE&labelColor=0d1117&color=22D3EE" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/prabhaskodela"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=22D3EE&labelColor=0d1117&color=22D3EE" alt="LinkedIn" /></a>
-<a href="https://leetcode.com/u/SanthoshPrabhasKodela/"><img src="https://img.shields.io/badge/LeetCode-0d1117?style=for-the-badge&logo=leetcode&logoColor=A78BFA&labelColor=0d1117&color=A78BFA" alt="LeetCode" /></a>
-<a href="mailto:Kodelasanthoshprabhas@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=A78BFA&labelColor=0d1117&color=A78BFA" alt="Email" /></a>
+<!-- Edit lines= to change the typing text (separate with ;) -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1100&color=C9C9C6&center=true&vCenter=true&width=640&height=40&lines=CSE+%C2%B7+AI+%26+Future+Technologies;Building+my+path+one+idea+at+a+time;Solving+problems+on+LeetCode;Open+to+learning+%26+collaborating" alt="Typing animation" />
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=PrabhasKodela&label=VIEWS&color=22D3EE&style=flat-square&labelColor=0d1117" alt="Views" />
-<img src="https://img.shields.io/github/followers/PrabhasKodela?label=FOLLOWERS&style=flat-square&color=A78BFA&labelColor=0d1117" alt="Followers" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt="" />
-
-<!-- ======================= ABOUT ======================= -->
-<h2 align="center">✨ About Me</h2>
-
-<div align="center">
-
-<!-- Update this bio whenever you like -->
-<table>
-<tr>
-<td>
-
-<pre>
-<b>$ whoami</b>
-Kodela Santhosh Prabhas
-
-<b>$ role</b>
-Full Stack Developer · B.Tech CSE (AIFT) @ SRM University AP
-
-<b>$ location</b>
-Rajahmundry, Andhra Pradesh, India 🇮🇳
-
-<b>$ focus</b>
-Web Development · AI / ML · Problem Solving
-
-<b>$ mindset</b>
-Passionate about coding and gaining new skills every day
-
-<b>$ goal</b>
-Become an AI-savvy full stack engineer building scalable,
-intelligent products and contributing to open source
-
-<b>$ status</b>
-🟢 Open to internships, entry-level roles & collaborations
-</pre>
-
-</td>
-</tr>
-</table>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt="" />
-
-<!-- ======================= TECH STACK ======================= -->
-<h2 align="center">🛠️ Tech Stack</h2>
-
-<div align="center">
-
-<!-- Add/remove icons in i= (full list at https://skillicons.dev) -->
-<img src="https://skillicons.dev/icons?i=py,js,java,cpp,html,css,nodejs,git,github,vscode,linux&theme=dark&perline=11" alt="Skills" />
+<a href="https://kodelasanthoshprabhasportfolio1.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-E5E5E2?style=for-the-badge&labelColor=E5E5E2&color=E5E5E2&logo=vercel&logoColor=111111" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/prabhaskodela"><img src="https://img.shields.io/badge/LINKEDIN-141416?style=for-the-badge&logo=linkedin&logoColor=E5E5E2&labelColor=141416&color=141416" alt="LinkedIn" /></a>
+<a href="https://leetcode.com/u/SanthoshPrabhasKodela/"><img src="https://img.shields.io/badge/LEETCODE-141416?style=for-the-badge&logo=leetcode&logoColor=E5E5E2&labelColor=141416&color=141416" alt="LeetCode" /></a>
+<a href="mailto:kodelasanthoshprabhas@gmail.com"><img src="https://img.shields.io/badge/EMAIL-141416?style=for-the-badge&logo=gmail&logoColor=E5E5E2&labelColor=141416&color=141416" alt="Email" /></a>
 
 <br/><br/>
 
-<table>
-<tr>
-<td align="center"><b>💬 Languages</b></td>
-<td>Python · JavaScript · Java · C++</td>
-</tr>
-<tr>
-<td align="center"><b>🎨 Frontend</b></td>
-<td>HTML · CSS</td>
-</tr>
-<tr>
-<td align="center"><b>⚙️ Backend</b></td>
-<td>Node.js</td>
-</tr>
-<tr>
-<td align="center"><b>🧰 Tools</b></td>
-<td>Git · GitHub · VS Code · Linux</td>
-</tr>
-</table>
+<img src="https://komarev.com/ghpvc/?username=PrabhasKodela&label=VIEWS&color=2a2a2d&style=flat-square&labelColor=141416" alt="Views" />
+<img src="https://img.shields.io/github/followers/PrabhasKodela?label=FOLLOWERS&style=flat-square&color=2a2a2d&labelColor=141416" alt="Followers" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt="" />
+<br/>
 
-<!-- ======================= PROJECTS ======================= -->
-<h2 align="center">🚀 Featured Projects</h2>
+<!-- ============================ 01 / PROFILE ============================ -->
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d0e,50:4a4a4d,100:0d0d0e&height=1" width="100%" alt="" />
+
+<h3 align="center"><code>01 / PROFILE</code></h3>
 
 <div align="center">
 
-<!-- When a project is ready, replace a card with:
+<sub><b>THE HUMAN BEHIND THE CODE</b></sub>
+
+<br/><br/>
+
+I'm **Kodela Santhosh Prabhas**, studying Computer Science and Engineering at **SRM AP**.<br/>
+I'm interested in how technology can make complex ideas useful and accessible.<br/>
+My focus is **AI and Future Technologies**, and I'm building my path one project and new idea at a time.
+
+<br/>
+
+<!-- Update any row anytime -->
+| | |
+|:--|:--|
+| **Name** | Kodela Santhosh Prabhas |
+| **Field of study** | Computer Science & Engineering — AI and Future Technologies |
+| **University** | SRM AP · 2026 — 2030 |
+| **Location** | Rajahmundry, Andhra Pradesh, India |
+| **Focus** | Web Development · AI / Machine Learning · Problem Solving |
+| **Status** | 🔴 Open to learning, internships & collaborations |
+
+<br/>
+
+<sub><code>🐾 Meet Jockey, my Shih Tzu — the real senior engineer on the team.</code></sub>
+
+</div>
+
+<br/>
+
+<!-- ============================ 02 / PROJECTS ============================ -->
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d0e,50:4a4a4d,100:0d0d0e&height=1" width="100%" alt="" />
+
+<h3 align="center"><code>02 / PROJECTS</code></h3>
+
+<div align="center">
+
+<sub><b>WORK YOU NEED TO SEE</b></sub>
+
+<br/><br/>
+
+<!-- When a project is ready, replace the shelf with:
 ### 🔹 [Project Name](GitHub-Link)
 > One-line description
 - **Tech Stack:** Tech1 · Tech2 · Tech3
@@ -113,94 +87,171 @@ intelligent products and contributing to open source
 
 <table>
 <tr>
-<td align="center" width="33%">
-<h3>🌐 Full Stack App</h3>
-<img src="https://img.shields.io/badge/COMING%20SOON-22D3EE?style=flat-square&labelColor=0d1117" alt="Coming soon" /><br/><br/>
-<sub>A full stack web application<br/>currently in the works.</sub>
-</td>
-<td align="center" width="33%">
-<h3>🤖 AI / ML Project</h3>
-<img src="https://img.shields.io/badge/COMING%20SOON-A78BFA?style=flat-square&labelColor=0d1117" alt="Coming soon" /><br/><br/>
-<sub>An intelligent project<br/>on the roadmap.</sub>
-</td>
-<td align="center" width="33%">
-<h3>⚡ More Builds</h3>
-<img src="https://img.shields.io/badge/COMING%20SOON-22D3EE?style=flat-square&labelColor=0d1117" alt="Coming soon" /><br/><br/>
-<sub>More exciting things<br/>on the way.</sub>
+<td align="center" width="100%">
+<br/>
+<code>&lt;/&gt;  PROJECT SHELF</code><br/><br/>
+<b>Ready for what's next.</b><br/><br/>
+<sub>I'll add projects here as I complete work I'm ready to share.</sub><br/><br/>
+<img src="https://img.shields.io/badge/COMING_SOON-141416?style=flat-square&labelColor=141416&color=ff4d3d" alt="Coming soon" />
+<br/><br/>
 </td>
 </tr>
 </table>
 
-<sub>⭐ Follow this profile to catch new projects as they drop</sub>
+<sub>Follow this profile to catch new projects as they drop.</sub>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt="" />
+<br/>
 
-<!-- ======================= PROBLEM SOLVING ======================= -->
-<h2 align="center">🧩 Problem Solving</h2>
+<!-- ============================ 03 / SKILLS ============================ -->
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d0e,50:4a4a4d,100:0d0d0e&height=1" width="100%" alt="" />
+
+<h3 align="center"><code>03 / SKILLS &amp; FOCUS AREAS</code></h3>
+
+<div align="center">
+
+<sub><b>ALL THE THINGS I'M EXPLORING</b></sub>
+
+<br/><br/>
+
+<table>
+<tr>
+<td align="center" width="25%">
+<code>01 &nbsp;{ }</code><br/><br/>
+<b>Programming</b><br/>
+<sub>Languages &amp; problem solving</sub>
+</td>
+<td align="center" width="25%">
+<code>02 &nbsp;AI</code><br/><br/>
+<b>AI &amp; Data</b><br/>
+<sub>Intelligent systems &amp; data</sub>
+</td>
+<td align="center" width="25%">
+<code>03 &nbsp;⌘</code><br/><br/>
+<b>Software</b><br/>
+<sub>Web &amp; digital experiences</sub>
+</td>
+<td align="center" width="25%">
+<code>04 &nbsp;&lt;/&gt;</code><br/><br/>
+<b>Tools</b><br/>
+<sub>Building &amp; collaboration</sub>
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- Add/remove icons in i= (full list at https://skillicons.dev) -->
+<img src="https://skillicons.dev/icons?i=py,js,java,cpp,html,css,nodejs,git,github,vscode,linux&theme=dark&perline=11" alt="Skills" />
+
+<br/><br/>
+
+| | |
+|:--|:--|
+| **Languages** | Python · JavaScript · Java · C++ |
+| **Frontend** | HTML · CSS |
+| **Backend** | Node.js |
+| **Tools** | Git · GitHub · VS Code · Linux |
+
+</div>
+
+<br/>
+
+<!-- ============================ 04 / PROBLEM SOLVING ============================ -->
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d0e,50:4a4a4d,100:0d0d0e&height=1" width="100%" alt="" />
+
+<h3 align="center"><code>04 / PROBLEM SOLVING</code></h3>
 
 <div align="center">
 
 <a href="https://leetcode.com/u/SanthoshPrabhasKodela/">
-  <img src="https://leetcard.jacoblin.cool/SanthoshPrabhasKodela?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" width="600" />
+  <img src="https://leetcard.jacoblin.cool/SanthoshPrabhasKodela?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode stats" width="600" />
 </a>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt="" />
+<br/>
 
-<!-- ======================= GITHUB STATS ======================= -->
-<h2 align="center">📊 GitHub Analytics</h2>
+<!-- ============================ 05 / EDUCATION ============================ -->
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d0e,50:4a4a4d,100:0d0d0e&height=1" width="100%" alt="" />
+
+<h3 align="center"><code>05 / ACADEMIC JOURNEY</code></h3>
 
 <div align="center">
 
-<!-- Colors are set to match the palette; change hex codes to restyle -->
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=PrabhasKodela&show_icons=true&hide_border=true&count_private=true&bg_color=0d1117&title_color=22D3EE&icon_color=A78BFA&text_color=c9d1d9&rank_icon=github" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PrabhasKodela&layout=compact&hide_border=true&langs_count=8&bg_color=0d1117&title_color=22D3EE&text_color=c9d1d9" alt="Top languages" />
+<sub><b>LEARNING IN PROGRESS</b></sub>
+
+<br/><br/>
+
+| Years | Institution | Program | Score |
+|:--:|:--|:--|:--:|
+| **2026 — 2030** | SRM AP | B.Tech · CSE (AI & Future Technologies) | Undergraduate |
+| **2024 — 2026** | Sasi Educational Institutes | 10+2 · CBSE | 84.8% |
+| **2023 — 2024** | Sasi Educational Institutes | 10th · CBSE | 93.6% |
+
+</div>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=PrabhasKodela&hide_border=true&background=0d1117&ring=22D3EE&fire=A78BFA&currStreakLabel=22D3EE&currStreakNum=ffffff&sideNums=ffffff&sideLabels=c9d1d9&dates=8b949e" alt="Streak" />
+<!-- ============================ 06 / ACTIVITY ============================ -->
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d0e,50:4a4a4d,100:0d0d0e&height=1" width="100%" alt="" />
+
+<h3 align="center"><code>06 / ACTIVITY</code></h3>
+
+<div align="center">
+
+<!-- Grayscale card colors; change the hex values to restyle -->
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=PrabhasKodela&show_icons=true&hide_border=true&count_private=true&bg_color=0d0d0e&title_color=f4f4f2&icon_color=8a8a8d&text_color=a8a8ab&rank_icon=github" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PrabhasKodela&layout=compact&hide_border=true&langs_count=8&bg_color=0d0d0e&title_color=f4f4f2&text_color=a8a8ab" alt="Top languages" />
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=PrabhasKodela&theme=tokyo-night&hide_border=true&area=true&bg_color=0d1117&color=22D3EE&line=22D3EE&point=ffffff" alt="Activity graph" width="100%" />
+<img src="https://streak-stats.demolab.com?user=PrabhasKodela&hide_border=true&background=0d0d0e&ring=ff4d3d&fire=ff4d3d&currStreakLabel=f4f4f2&currStreakNum=f4f4f2&sideNums=f4f4f2&sideLabels=8a8a8d&dates=6a6a6d" alt="Streak" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=PrabhasKodela&theme=github-dark&hide_border=true&area=true&bg_color=0d0d0e&color=c9c9c6&line=c9c9c6&point=ff4d3d" alt="Activity graph" width="100%" />
 
 </div>
 
 <!-- ===================== ACHIEVEMENTS (add when ready, then delete these comment markers) =====================
 
-<h2 align="center">🏆 Achievements & Certifications</h2>
+<h3 align="center"><code>07 / ACHIEVEMENTS</code></h3>
 
 - 🏅 Your achievement or certification here
 
 -->
 
-<!-- ===================== CURRENTLY LEARNING (add when ready, then delete these comment markers) =====================
+<br/>
 
-<h2 align="center">📚 Currently Learning</h2>
+<!-- ============================ CONNECT ============================ -->
 
-- 🌱 Technology you are learning
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d0e,50:4a4a4d,100:0d0d0e&height=1" width="100%" alt="" />
 
--->
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt="" />
-
-<!-- ======================= CONNECT ======================= -->
-<h2 align="center">🤝 Let's Connect</h2>
+<h3 align="center"><code>LET'S CONNECT</code></h3>
 
 <div align="center">
 
-<sub>Open to internships, entry-level roles, open-source work and collaborations.</sub>
+<sub><b>SAY HELLO.</b><br/>Reach out to connect, share an idea, or follow what I'm learning and building.</sub>
 
 <br/><br/>
 
-<a href="https://kodelasanthoshprabhasportfolio1.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-22D3EE?style=for-the-badge&logo=vercel&logoColor=0d1117" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/prabhaskodela"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://leetcode.com/u/SanthoshPrabhasKodela/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=0d1117" alt="LeetCode" /></a>
-<a href="mailto:Kodelasanthoshprabhas@gmail.com"><img src="https://img.shields.io/badge/Email-A78BFA?style=for-the-badge&logo=gmail&logoColor=0d1117" alt="Email" /></a>
+<a href="mailto:kodelasanthoshprabhas@gmail.com"><b>kodelasanthoshprabhas@gmail.com ↗</b></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer&text=Thanks%20for%20visiting!&fontSize=22&fontColor=22D3EE&fontAlignY=68" width="100%" alt="Footer" />
+<br/><br/>
+
+<a href="https://kodelasanthoshprabhasportfolio1.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-E5E5E2?style=for-the-badge&labelColor=E5E5E2&color=E5E5E2&logo=vercel&logoColor=111111" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/prabhaskodela"><img src="https://img.shields.io/badge/LINKEDIN-141416?style=for-the-badge&logo=linkedin&logoColor=E5E5E2&labelColor=141416&color=141416" alt="LinkedIn" /></a>
+<a href="https://leetcode.com/u/SanthoshPrabhasKodela/"><img src="https://img.shields.io/badge/LEETCODE-141416?style=for-the-badge&logo=leetcode&logoColor=E5E5E2&labelColor=141416&color=141416" alt="LeetCode" /></a>
+<a href="https://github.com/PrabhasKodela"><img src="https://img.shields.io/badge/GITHUB-141416?style=for-the-badge&logo=github&logoColor=E5E5E2&labelColor=141416&color=141416" alt="GitHub" /></a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0e,100:2a2a2d&height=110&section=footer&text=KODELA%20SANTHOSH%20PRABHAS&fontSize=16&fontColor=8a8a8d&fontAlignY=72" width="100%" alt="Footer" />
 
 </div>
