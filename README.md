@@ -61,16 +61,9 @@ My personal portfolio, featuring a custom car welcome screen, selected work, and
 
 ## GitHub activity
 
-<div align="center">
+GitHub’s native contribution graph is displayed on this profile below the README.
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Prabhaskodela&show_icons=true&hide_border=true&bg_color=0d0d0e&title_color=f4f4f2&icon_color=b7b7b4&text_color=a8a8ab" alt="GitHub profile statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prabhaskodela&layout=compact&hide_border=true&langs_count=6&bg_color=0d0d0e&title_color=f4f4f2&text_color=a8a8ab" alt="Most-used repository languages" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Prabhaskodela&theme=github-dark&hide_border=true&area=true&bg_color=0d0d0e&color=c9c9c6&line=c9c9c6&point=eeeeea" alt="GitHub contribution activity graph" width="100%" />
-
-</div>
+[View my GitHub activity ↗](https://github.com/Prabhaskodela)
 
 ## LeetCode
 
