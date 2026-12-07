@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="hero.svg" width="100%" alt="Kodela Santhosh Prabhas with a silver car illustration" />
+<img src="hero-career.svg" width="100%" alt="Kodela Santhosh Prabhas with a silver car illustration" />
 
 <br/>
 
