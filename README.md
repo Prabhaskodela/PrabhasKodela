@@ -54,7 +54,7 @@ A class collaboration space organized around workspaces, semesters, and subject 
 A personal portfolio featuring the custom car welcome screen, selected work, and academic background.
 
 **HTML · CSS · JavaScript**  
-[Repository ↗](https://github.com/Prabhaskodela/portfolio_v1)
+[Repository ↗](https://github.com/Prabhaskodela/portfolio_v1) · [Live site ↗](https://kodelasanthoshprabhasportfolio1.vercel.app/)
 
 </td>
 </tr>
