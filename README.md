@@ -44,7 +44,7 @@ I’m **Kodela Santhosh Prabhas**, a first-year B.Tech student studying **Comput
 A class collaboration space organized around workspaces, semesters, and subject channels, with chat and study tools.
 
 **JavaScript**  
-[Repository ↗](https://github.com/Prabhaskodela/Spirit) · [Live site ↗](https://spiritedworkspace.vercel.app/)
+<a href="https://github.com/Prabhaskodela/Spirit"><img src="./badges/repository.svg" alt="Spirit repository" /></a> &nbsp; <a href="https://spiritedworkspace.vercel.app/"><img src="./badges/live-site.svg" alt="Spirit live site" /></a>
 
 </td>
 <td width="50%" valign="top">
@@ -54,7 +54,7 @@ A class collaboration space organized around workspaces, semesters, and subject 
 A personal portfolio featuring the custom car welcome screen, selected work, and academic background.
 
 **HTML · CSS · JavaScript**  
-<a href="https://github.com/Prabhaskodela/portfolio_v1"><img src="https://img.shields.io/badge/REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio v1 repository" /></a> <a href="https://kodelasanthoshprabhasportfolio1.vercel.app/"><img src="https://img.shields.io/badge/LIVE_SITE-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio live site" /></a>
+<a href="https://github.com/Prabhaskodela/portfolio_v1"><img src="./badges/repository.svg" alt="Portfolio v1 repository" /></a> &nbsp; <a href="https://kodelasanthoshprabhasportfolio1.vercel.app/"><img src="./badges/live-site.svg" alt="Portfolio live site" /></a>
 
 </td>
 </tr>
