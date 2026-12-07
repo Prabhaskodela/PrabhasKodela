@@ -6,18 +6,18 @@
 
 </div>
 
-<table>
-<tr><td>
+<table align="center">
+<tr><td align="center">
 
 <h2><img src="./badges/heading-about-v2.svg" alt="About" /></h2>
 
-I’m **Kodela Santhosh Prabhas**, a first-year B.Tech student studying **Computer Science and Engineering at SRM AP**, focused on **AI and Future Technologies**. I’m developing my software foundation through web projects and problem-solving practice.
+<p align="center">I’m <strong>Kodela Santhosh Prabhas</strong>, a first-year B.Tech student studying <strong>Computer Science and Engineering at SRM AP</strong>, focused on <strong>AI and Future Technologies</strong>. I’m developing my software foundation through web projects and problem-solving practice.</p>
 
 </td></tr>
 </table>
 
-<table>
-<tr><td>
+<table align="center">
+<tr><td align="center">
 
 <h2><img src="./badges/heading-skills-v2.svg" alt="Skills" /></h2>
 
@@ -34,13 +34,12 @@ I’m **Kodela Santhosh Prabhas**, a first-year B.Tech student studying **Comput
 </td></tr>
 </table>
 
-<table>
-<tr><td>
+<table align="center">
+<tr><td align="center">
 
 <h2><img src="./badges/heading-education-v2.svg" alt="Education" /></h2>
 
-**B.Tech · Computer Science and Engineering**  
-SRM AP · AI and Future Technologies · 2026–2030
+<p align="center"><strong>B.Tech · Computer Science and Engineering</strong><br/>SRM AP · AI and Future Technologies · 2026–2030</p>
 
 </td></tr>
 </table>
