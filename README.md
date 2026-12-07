@@ -2,34 +2,24 @@
 
 <img src="hero-career-animated.gif" width="100%" alt="Kodela Santhosh Prabhas with a moving silver car illustration" />
 
-<br/>
-
-**Computer Science student building practical software projects and strengthening development skills.**
-
-<br/>
-
-<table align="center">
-<tr>
-<td align="center"><a href="https://kodelasanthoshprabhasportfolio1.vercel.app/"><img src="./badges/link-portfolio-v2.svg" alt="Portfolio" /></a></td>
-<td align="center"><a href="https://www.linkedin.com/in/prabhaskodela"><img src="./badges/link-linkedin-v2.svg" alt="LinkedIn" /></a></td>
-<td align="center"><a href="https://leetcode.com/u/SanthoshPrabhasKodela/"><img src="./badges/link-leetcode-v3.svg" alt="LeetCode" /></a></td>
-<td align="center"><a href="mailto:kodelasanthoshprabhas@gmail.com"><img src="./badges/link-gmail-v2.svg" alt="Email" /></a></td>
-</tr>
-</table>
+<p><strong>Computer Science student building practical software projects and strengthening development skills.</strong></p><a href="https://kodelasanthoshprabhasportfolio1.vercel.app/"><img src="./badges/link-portfolio-v2.svg" alt="Portfolio" /></a> &nbsp; <a href="https://www.linkedin.com/in/prabhaskodela"><img src="./badges/link-linkedin-v2.svg" alt="LinkedIn" /></a> &nbsp; <a href="https://leetcode.com/u/SanthoshPrabhasKodela/"><img src="./badges/link-leetcode-v3.svg" alt="LeetCode" /></a> &nbsp; <a href="mailto:kodelasanthoshprabhas@gmail.com"><img src="./badges/link-gmail-v2.svg" alt="Email" /></a>
 
 </div>
 
----
+<table>
+<tr><td>
 
-<div>
-
-## ![About](./badges/heading-about-v2.svg)
+<h2><img src="./badges/heading-about-v2.svg" alt="About" /></h2>
 
 I’m **Kodela Santhosh Prabhas**, a first-year B.Tech student studying **Computer Science and Engineering at SRM AP**, focused on **AI and Future Technologies**. I’m developing my software foundation through web projects and problem-solving practice.
 
-</div>
+</td></tr>
+</table>
 
-## ![Skills](./badges/heading-skills-v2.svg)
+<table>
+<tr><td>
+
+<h2><img src="./badges/heading-skills-v2.svg" alt="Skills" /></h2>
 
 <table align="center">
 <tr>
@@ -41,13 +31,21 @@ I’m **Kodela Santhosh Prabhas**, a first-year B.Tech student studying **Comput
 </tr>
 </table>
 
-## ![Education](./badges/heading-education-v2.svg)
+</td></tr>
+</table>
+
+<table>
+<tr><td>
+
+<h2><img src="./badges/heading-education-v2.svg" alt="Education" /></h2>
 
 **B.Tech · Computer Science and Engineering**  
 SRM AP · AI and Future Technologies · 2026–2030
 
+</td></tr>
+</table>
 
-## ![Featured projects](./badges/heading-projects-v2.svg)
+<h2><img src="./badges/heading-projects-v2.svg" alt="Featured projects" /></h2>
 
 <table>
 <tr>
@@ -74,10 +72,12 @@ A personal portfolio featuring the custom car welcome screen, selected work, and
 </tr>
 </table>
 
-## ![Problem-solving practice](./badges/heading-problem-solving-v2.svg)
+<table>
+<tr><td align="center">
 
-<div align="center">
+<h2><img src="./badges/heading-problem-solving-v2.svg" alt="Problem-solving practice" /></h2>
 
 <img src="https://leetcard.jacoblin.cool/SanthoshPrabhasKodela?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode activity card" width="600" />
 
-</div>
+</td></tr>
+</table>
