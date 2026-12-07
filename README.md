@@ -1,30 +1,40 @@
 <div align="center">
 
-<a href="https://kodelasanthoshprabhasportfolio1.vercel.app/">
-  <img src="hero.svg" width="100%" alt="Kodela Santhosh Prabhas — CSE student at SRM AP, with a silver car illustration" />
-</a>
+<img src="hero.svg" width="100%" alt="Kodela Santhosh Prabhas with a silver car illustration" />
 
 <br/>
 
-<a href="https://kodelasanthoshprabhasportfolio1.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit%20site-E5E5E2?style=for-the-badge&logo=vercel&logoColor=111111&labelColor=141416" alt="Visit portfolio" /></a>
-<a href="https://www.linkedin.com/in/prabhaskodela"><img src="https://img.shields.io/badge/LINKEDIN-Connect-141416?style=for-the-badge&logo=linkedin&logoColor=E5E5E2" alt="LinkedIn" /></a>
-<a href="https://leetcode.com/u/SanthoshPrabhasKodela/"><img src="https://img.shields.io/badge/LEETCODE-Profile-141416?style=for-the-badge&logo=leetcode&logoColor=E5E5E2" alt="LeetCode" /></a>
-<a href="mailto:kodelasanthoshprabhas@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Say%20hello-141416?style=for-the-badge&logo=gmail&logoColor=E5E5E2" alt="Email" /></a>
+**Computer Science student building practical web projects and strengthening software fundamentals.**
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Prabhaskodela&label=PROFILE%20VIEWS&color=3b3b3e&style=flat-square" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/Prabhaskodela?label=FOLLOWERS&style=flat-square&color=3b3b3e" alt="GitHub followers" />
+[**PORTFOLIO ↗**](https://kodelasanthoshprabhasportfolio1.vercel.app/) &nbsp;·&nbsp;
+[**LINKEDIN ↗**](https://www.linkedin.com/in/prabhaskodela) &nbsp;·&nbsp;
+[**LEETCODE ↗**](https://leetcode.com/u/SanthoshPrabhasKodela/) &nbsp;·&nbsp;
+[**EMAIL ↗**](mailto:kodelasanthoshprabhas@gmail.com)
 
 </div>
 
 ---
 
-## About me
+## Profile
 
-I’m **Kodela Santhosh Prabhas**, a first-year B.Tech student studying **Computer Science and Engineering at SRM AP**, focused on **AI and Future Technologies**. I’m learning by building projects and exploring how technology can make complex ideas useful and accessible.
+I’m **Kodela Santhosh Prabhas**, a first-year B.Tech student studying **Computer Science and Engineering at SRM AP**, with a focus on **AI and Future Technologies**. I’m building my foundation through hands-on projects, web development, and problem-solving practice.
 
-## Featured projects
+## Skills
+
+| Area | Evidence |
+| --- | --- |
+| **Web development** | HTML, CSS, JavaScript — used in my portfolio; JavaScript also appears in Spirit |
+| **Version control & collaboration** | GitHub and public repositories |
+| **Study focus** | AI and Future Technologies |
+
+![HTML](https://img.shields.io/badge/HTML-222?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-222?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-222?style=flat-square&logo=javascript&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-222?style=flat-square&logo=github&logoColor=white)
+
+## Selected projects
 
 <table>
 <tr>
@@ -34,18 +44,18 @@ I’m **Kodela Santhosh Prabhas**, a first-year B.Tech student studying **Comput
 
 A class collaboration space organized around workspaces, semesters, and subject channels, with chat and study tools.
 
-**Repository language:** JavaScript  
-[Open the live site ↗](https://spiritedworkspace.vercel.app/)
+**Technology:** JavaScript  
+[Repository ↗](https://github.com/Prabhaskodela/Spirit) · [Live site ↗](https://spiritedworkspace.vercel.app/)
 
 </td>
 <td width="50%" valign="top">
 
 ### [Portfolio v1](https://github.com/Prabhaskodela/portfolio_v1)
 
-My personal portfolio, featuring a custom car welcome screen, selected work, and academic background.
+A personal portfolio featuring a custom car welcome screen, selected work, and academic background.
 
-**Repository language:** HTML  
-[View the live portfolio ↗](https://kodelasanthoshprabhasportfolio1.vercel.app/)
+**Technology:** HTML · CSS · JavaScript  
+[Repository ↗](https://github.com/Prabhaskodela/portfolio_v1)
 
 </td>
 </tr>
@@ -53,50 +63,15 @@ My personal portfolio, featuring a custom car welcome screen, selected work, and
 
 ## Education
 
-| Years | Institution | Program | Result |
-|:--:|:--|:--|:--:|
-| 2026–2030 | SRM AP | B.Tech · CSE (AI and Future Technologies) | Undergraduate |
-| 2024–2026 | Sasi Educational Institutes | 10+2 · CBSE | 84.8% |
-| 2023–2024 | Sasi Educational Institutes | 10th · CBSE | 93.6% |
+**B.Tech, Computer Science and Engineering**  
+SRM AP · AI and Future Technologies · 2026–2030
 
-## GitHub activity
-
-GitHub’s native contribution graph is displayed on this profile below the README.
-
-[View my GitHub activity ↗](https://github.com/Prabhaskodela)
-
-## LeetCode
+## Problem-solving practice
 
 <div align="center">
 
-<a href="https://leetcode.com/u/SanthoshPrabhasKodela/">
-  <img src="https://leetcard.jacoblin.cool/SanthoshPrabhasKodela?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode profile and activity" width="600" />
-</a>
+<img src="https://leetcard.jacoblin.cool/SanthoshPrabhasKodela?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode activity card" width="600" />
 
 </div>
 
-## Beyond the code
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Prabhaskodela/portfolio_v1/main/assets/jockey.png" width="360" alt="Jockey, my Shih Tzu" />
-
-<br/>
-
-<sub>Meet Jockey, my Shih Tzu.</sub>
-
-</div>
-
-## Languages shown by GitHub
-
-**HTML** · portfolio_v1 &nbsp; | &nbsp; **JavaScript** · Spirit
-
-<sub>Repository language labels are not proficiency ratings.</sub>
-
----
-
-<div align="center">
-
-**[Portfolio](https://kodelasanthoshprabhasportfolio1.vercel.app/) · [GitHub](https://github.com/Prabhaskodela) · [LinkedIn](https://www.linkedin.com/in/prabhaskodela) · [LeetCode](https://leetcode.com/u/SanthoshPrabhasKodela/)**
-
-</div>
+<sub>Languages and tools listed here are grounded in my public projects; they describe what I’ve used, not a proficiency rating.</sub>
