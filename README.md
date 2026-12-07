@@ -4,37 +4,35 @@
 
 <br/>
 
-**Computer Science student building practical web projects and strengthening software fundamentals.**
+**Computer Science student building practical software projects and strengthening development skills.**
 
 <br/><br/>
 
-[**PORTFOLIO ↗**](https://kodelasanthoshprabhasportfolio1.vercel.app/) &nbsp;·&nbsp;
-[**LINKEDIN ↗**](https://www.linkedin.com/in/prabhaskodela) &nbsp;·&nbsp;
-[**LEETCODE ↗**](https://leetcode.com/u/SanthoshPrabhasKodela/) &nbsp;·&nbsp;
-[**EMAIL ↗**](mailto:kodelasanthoshprabhas@gmail.com)
+<a href="https://kodelasanthoshprabhasportfolio1.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/prabhaskodela"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://leetcode.com/u/SanthoshPrabhasKodela/"><img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+<a href="mailto:kodelasanthoshprabhas@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
 ---
 
-## Profile
+## About
 
-I’m **Kodela Santhosh Prabhas**, a first-year B.Tech student studying **Computer Science and Engineering at SRM AP**, with a focus on **AI and Future Technologies**. I’m building my foundation through hands-on projects, web development, and problem-solving practice.
+I’m **Kodela Santhosh Prabhas**, a first-year B.Tech student studying **Computer Science and Engineering at SRM AP**, focused on **AI and Future Technologies**. I’m developing my software foundation through web projects and problem-solving practice.
 
 ## Skills
 
-| Area | Evidence |
-| --- | --- |
-| **Web development** | HTML, CSS, JavaScript — used in my portfolio; JavaScript also appears in Spirit |
-| **Version control & collaboration** | GitHub and public repositories |
-| **Study focus** | AI and Future Technologies |
+<div align="center">
 
-![HTML](https://img.shields.io/badge/HTML-222?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-222?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-222?style=flat-square&logo=javascript&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-222?style=flat-square&logo=github&logoColor=white)
+<img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
+<img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
 
-## Selected projects
+</div>
+
+## Featured projects
 
 <table>
 <tr>
@@ -44,7 +42,7 @@ I’m **Kodela Santhosh Prabhas**, a first-year B.Tech student studying **Comput
 
 A class collaboration space organized around workspaces, semesters, and subject channels, with chat and study tools.
 
-**Technology:** JavaScript  
+**JavaScript**  
 [Repository ↗](https://github.com/Prabhaskodela/Spirit) · [Live site ↗](https://spiritedworkspace.vercel.app/)
 
 </td>
@@ -52,9 +50,9 @@ A class collaboration space organized around workspaces, semesters, and subject 
 
 ### [Portfolio v1](https://github.com/Prabhaskodela/portfolio_v1)
 
-A personal portfolio featuring a custom car welcome screen, selected work, and academic background.
+A personal portfolio featuring the custom car welcome screen, selected work, and academic background.
 
-**Technology:** HTML · CSS · JavaScript  
+**HTML · CSS · JavaScript**  
 [Repository ↗](https://github.com/Prabhaskodela/portfolio_v1)
 
 </td>
@@ -63,7 +61,7 @@ A personal portfolio featuring a custom car welcome screen, selected work, and a
 
 ## Education
 
-**B.Tech, Computer Science and Engineering**  
+**B.Tech · Computer Science and Engineering**  
 SRM AP · AI and Future Technologies · 2026–2030
 
 ## Problem-solving practice
@@ -73,5 +71,3 @@ SRM AP · AI and Future Technologies · 2026–2030
 <img src="https://leetcard.jacoblin.cool/SanthoshPrabhasKodela?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode activity card" width="600" />
 
 </div>
-
-<sub>Languages and tools listed here are grounded in my public projects; they describe what I’ve used, not a proficiency rating.</sub>
