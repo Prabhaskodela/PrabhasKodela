@@ -37,6 +37,8 @@
 <table width="100%">
 <tr><td width="100%" align="center">
 
+<img src="./badges/panel-width.svg" width="1200" height="1" alt="" />
+
 <h2><img src="./badges/heading-education-v2.svg" alt="Education" /></h2>
 
 <p align="center"><strong>B.Tech · Computer Science and Engineering</strong><br/>SRM AP · AI and Future Technologies · 2026–2030</p>
@@ -76,6 +78,8 @@ A personal portfolio featuring the custom car welcome screen, selected work, and
 
 <table width="100%">
 <tr><td width="100%" align="center">
+
+<img src="./badges/panel-width.svg" width="1200" height="1" alt="" />
 
 <h2><img src="./badges/heading-problem-solving-v2.svg" alt="Problem-solving practice" /></h2>
 
