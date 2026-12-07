@@ -7,7 +7,6 @@
 </defs>
 <rect width="1200" height="420" fill="url(#bg)"/><ellipse cx="885" cy="315" rx="400" ry="250" fill="url(#glow)"/><rect width="1200" height="420" fill="url(#grid)"/>
 <path d="M0 352H1200" stroke="#fff" stroke-opacity=".15"/>
-<text x="72" y="86" fill="#c7c6c4" font-family="monospace" font-size="15" letter-spacing="4">SRM AP  ·  COMPUTER SCIENCE &amp; ENGINEERING</text>
 <text x="68" y="190" fill="#f3f2ef" font-family="Arial,sans-serif" font-size="76" font-weight="800" letter-spacing="-4">KODELA</text>
 <text x="68" y="265" fill="#f3f2ef" font-family="Arial,sans-serif" font-size="76" font-weight="800" letter-spacing="-4">SANTHOSH</text>
 <text x="68" y="337" fill="#89898b" font-family="Arial,sans-serif" font-size="76" font-weight="800" letter-spacing="-4">PRABHAS</text>
@@ -37,5 +36,5 @@
               <path d="m114 209-20-16m13 26-23-7m37-25-14-22" fill="none" stroke="#aaa" stroke-width="3" stroke-linecap="round"/>
             </g>
           </g>
-<text x="74" y="390" fill="#bcbab7" font-family="monospace" font-size="13" letter-spacing="3">B.TECH · AI AND FUTURE TECHNOLOGIES</text>
+<text x="74" y="390" fill="#bcbab7" font-family="monospace" font-size="13" letter-spacing="3">WEB PROJECTS · PROBLEM SOLVING · AI EXPLORATION</text>
 </svg>
