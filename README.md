@@ -45,9 +45,12 @@ SRM AP · AI and Future Technologies · 2026–2030
 </td></tr>
 </table>
 
+<table>
+<tr><td colspan="2" align="center">
+
 <h2><img src="./badges/heading-projects-v2.svg" alt="Featured projects" /></h2>
 
-<table>
+</td></tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -72,7 +75,7 @@ A personal portfolio featuring the custom car welcome screen, selected work, and
 </tr>
 </table>
 
-<table>
+<table align="center">
 <tr><td align="center">
 
 <h2><img src="./badges/heading-problem-solving-v2.svg" alt="Problem-solving practice" /></h2>
