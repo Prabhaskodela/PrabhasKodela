@@ -39,7 +39,7 @@ I’m **Kodela Santhosh Prabhas**, a first-year B.Tech student studying **Comput
 <tr>
 <td width="50%" valign="top">
 
-### [Spirit](https://github.com/Prabhaskodela/Spirit)
+### [![Spirit](./badges/spirit-title.svg)](https://github.com/Prabhaskodela/Spirit)
 
 A class collaboration space organized around workspaces, semesters, and subject channels, with chat and study tools.
 
@@ -49,7 +49,7 @@ A class collaboration space organized around workspaces, semesters, and subject 
 </td>
 <td width="50%" valign="top">
 
-### [Portfolio v1](https://github.com/Prabhaskodela/portfolio_v1)
+### [![Portfolio v1](./badges/portfolio-title.svg)](https://github.com/Prabhaskodela/portfolio_v1)
 
 A personal portfolio featuring the custom car welcome screen, selected work, and academic background.
 
