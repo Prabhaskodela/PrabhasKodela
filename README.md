@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="hero-career-animated.gif" width="100%" alt="Personal career banner featuring Kodela Santhosh Prabhas" />
+<img src="hero-career-animated.gif" width="100%" alt="Kodela Santhosh Prabhas — software development profile banner" />
 
-<p><strong>Computer Science student building practical software and learning through hands-on development.</strong></p>
+<h2>Software Development · Web Technologies · Problem Solving</h2>
+
+<p>Building practical digital experiences through thoughtful design, clean code, and continuous learning.</p>
 
 <a href="https://kodelasanthoshprabhasportfolio1.vercel.app/"><img src="./badges/link-portfolio-v2.svg" alt="Portfolio" /></a>
 &nbsp;
@@ -16,13 +18,13 @@
 
 ---
 
-## About
+## Professional Summary
 
-I’m **Kodela Santhosh Prabhas**, a first-year **B.Tech Computer Science and Engineering** student at **SRM AP**, focused on **AI and Future Technologies**.
+I’m **Kodela Santhosh Prabhas**, a **Computer Science and Engineering student at SRM AP**, focused on **AI and Future Technologies**.
 
-I’m building a strong software foundation through practical web development, personal projects, and problem-solving practice.
+I enjoy turning ideas into working software. My current work centres on web development, building user-focused projects, strengthening programming fundamentals, and solving problems through code. I’m eager to contribute, learn from experienced developers, and grow through real-world engineering challenges.
 
-## Skills
+## Technical Skills
 
 <div align="center">
 
@@ -34,50 +36,56 @@ I’m building a strong software foundation through practical web development, p
 
 </div>
 
-## Education
-
-**B.Tech · Computer Science and Engineering**  
-SRM AP · AI and Future Technologies  
-2026–2030
-
 ## Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3><a href="https://github.com/Prabhaskodela/Spirit">Spirit</a></h3>
+<h3><a href="https://github.com/Prabhaskodela/Spirit">Spirit — Collaborative Learning Workspace</a></h3>
 
-A class collaboration space organized around workspaces, semesters, and subject channels, with chat and study tools.
+A web-based space designed to make class collaboration more organised.
 
-**Built with:** JavaScript
+- Structures collaboration around workspaces, semesters, and subject channels.
+- Brings chat and study tools into one shared experience.
+- Built with JavaScript.
 
-<a href="https://github.com/Prabhaskodela/Spirit"><img src="./badges/repository.svg" alt="View Spirit repository" /></a>
+<a href="https://github.com/Prabhaskodela/Spirit"><img src="./badges/repository.svg" alt="View Spirit source code" /></a>
 &nbsp;
-<a href="https://spiritedworkspace.vercel.app/"><img src="./badges/live-site.svg" alt="Visit Spirit live site" /></a>
+<a href="https://spiritedworkspace.vercel.app/"><img src="./badges/live-site.svg" alt="Open Spirit live site" /></a>
 
 </td>
 <td width="50%" valign="top">
 
-<h3><a href="https://github.com/Prabhaskodela/portfolio_v1">Portfolio v1</a></h3>
+<h3><a href="https://github.com/Prabhaskodela/portfolio_v1">Personal Portfolio</a></h3>
 
-A personal portfolio featuring a custom car welcome screen, selected work, and academic background.
+A personal website presenting my background, projects, and development journey.
 
-**Built with:** HTML · CSS · JavaScript
+- Features a custom car-themed welcome experience.
+- Showcases selected work and academic interests.
+- Built with HTML, CSS, and JavaScript.
 
-<a href="https://github.com/Prabhaskodela/portfolio_v1"><img src="./badges/repository.svg" alt="View portfolio repository" /></a>
+<a href="https://github.com/Prabhaskodela/portfolio_v1"><img src="./badges/repository.svg" alt="View portfolio source code" /></a>
 &nbsp;
-<a href="https://kodelasanthoshprabhasportfolio1.vercel.app/"><img src="./badges/live-site.svg" alt="Visit portfolio live site" /></a>
+<a href="https://kodelasanthoshprabhasportfolio1.vercel.app/"><img src="./badges/live-site.svg" alt="Open portfolio live site" /></a>
 
 </td>
 </tr>
 </table>
 
-## Problem-Solving
+## Education
+
+**B.Tech — Computer Science and Engineering**  
+**SRM AP**  
+Focus: AI and Future Technologies
+
+## Problem Solving
 
 <div align="center">
 
-<img src="https://leetcard.jacoblin.cool/SanthoshPrabhasKodela?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode profile and activity" width="600" />
+<img src="https://leetcard.jacoblin.cool/SanthoshPrabhasKodela?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode profile and problem-solving activity" width="600" />
+
+<a href="https://leetcode.com/u/SanthoshPrabhasKodela/">View my LeetCode profile</a>
 
 </div>
 
@@ -85,6 +93,6 @@ A personal portfolio featuring a custom car welcome screen, selected work, and a
 
 <div align="center">
 
-*Learning by building. Improving one project at a time.*
+**Open to learning, collaboration, and opportunities to build useful software.**
 
 </div>
