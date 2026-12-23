@@ -1,94 +1,91 @@
 <div align="center">
 
-<img src="hero-career-animated.gif" width="100%" alt="Kodela Santhosh Prabhas — software development" />
+<img src="hero-career-animated.gif" width="100%" alt="Kodela Santhosh Prabhas — software development profile banner" />
 
-# Kodela Santhosh Prabhas
+<h2>Software Development · Web Technologies · Problem Solving</h2>
 
-### Computer Science & Engineering · Software Development
+<p>Building practical digital experiences through thoughtful design, clean code, and continuous learning.</p>
 
-**I build practical web applications, explore modern technologies, and turn ideas into working products.**
-
-<p>
-  <a href="https://kodelasanthoshprabhasportfolio1.vercel.app/"><img src="./badges/link-portfolio-v2.svg" alt="Portfolio" /></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/prabhaskodela"><img src="./badges/link-linkedin-v2.svg" alt="LinkedIn" /></a>
-  &nbsp;
-  <a href="https://leetcode.com/u/SanthoshPrabhasKodela/"><img src="./badges/link-leetcode-v3.svg" alt="LeetCode" /></a>
-  &nbsp;
-  <a href="mailto:kodelasanthoshprabhas@gmail.com"><img src="./badges/link-gmail-v2.svg" alt="Contact" /></a>
-</p>
+<a href="https://kodelasanthoshprabhasportfolio1.vercel.app/"><img src="./badges/link-portfolio-v2.svg" alt="Portfolio" /></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/prabhaskodela"><img src="./badges/link-linkedin-v2.svg" alt="LinkedIn" /></a>
+&nbsp;
+<a href="https://leetcode.com/u/SanthoshPrabhasKodela/"><img src="./badges/link-leetcode-v3.svg" alt="LeetCode" /></a>
+&nbsp;
+<a href="mailto:kodelasanthoshprabhas@gmail.com"><img src="./badges/link-gmail-v2.svg" alt="Email" /></a>
 
 </div>
 
 ---
 
-## Profile
+## Professional Summary
 
-Computer Science and Engineering student at **SRM AP**, focused on **AI and Future Technologies**. I enjoy developing useful software, learning how full-stack applications work, and improving through hands-on problem solving.
+I’m **Kodela Santhosh Prabhas**, a **Computer Science and Engineering student at SRM AP**, focused on **AI and Future Technologies**.
 
-My project work includes a collaborative learning platform with real-time communication, file sharing, authentication, and optional AI study tools, alongside responsive web experiences.
+I enjoy turning ideas into working software. My current work centres on web development, building user-focused projects, strengthening programming fundamentals, and solving problems through code. I’m eager to contribute, learn from experienced developers, and grow through real-world engineering challenges.
 
-## Technical Toolkit
+## Technical Skills
 
-| Area | Technologies |
-| --- | --- |
-| **Programming** | JavaScript, Python |
-| **Web development** | HTML, CSS, JavaScript |
-| **Backend & data** | Supabase, PostgreSQL, Supabase Auth, Realtime, Storage |
-| **AI integrations** | Ollama, Gemini API, Supabase Edge Functions |
-| **Application delivery** | Progressive Web Apps (PWA), Capacitor, Android |
-| **Other** | Node.js, Git, GitHub |
+<div align="center">
 
-## Selected Projects
+<img src="./badges/skill-python-v3.svg" alt="Python" />
+<img src="./badges/skill-html-v3.svg" alt="HTML" />
+<img src="./badges/skill-css-v3.svg" alt="CSS" />
+<img src="./badges/skill-javascript-v3.svg" alt="JavaScript" />
+<img src="./badges/skill-node-v3.svg" alt="Node.js" />
 
-### [Spirit — Collaborative Learning Platform](https://github.com/Prabhaskodela/Spirit)
+</div>
 
-A shared digital workspace that helps class communities communicate, organise coursework, and learn together.
+## Featured Projects
 
-- **Workspace organisation:** class workspaces, semester groups, subject channels, and member invitations.
-- **Real-time collaboration:** chat, replies, reactions, presence, and unread activity.
-- **Shared resources:** file uploads, shared PDFs and images, and workspace photo collections.
-- **AI study features:** optional document-based study assistance through local Ollama and a Gemini integration.
-- **Web and Android:** installable PWA experience and an Android app packaged with Capacitor.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Technology:** JavaScript, HTML, CSS, Supabase, PostgreSQL, Supabase Auth, Realtime, Storage, Edge Functions, Ollama, Gemini, Capacitor.
+<h3><a href="https://github.com/Prabhaskodela/Spirit">Spirit — Collaborative Learning Workspace</a></h3>
 
-<p>
-  <a href="https://spiritedworkspace.vercel.app/"><img src="./badges/live-site.svg" alt="Live application" /></a>
-  &nbsp;
-  <a href="https://github.com/Prabhaskodela/Spirit"><img src="./badges/repository.svg" alt="Source code" /></a>
-</p>
+A web-based space designed to make class collaboration more organised.
 
-### [Personal Portfolio](https://github.com/Prabhaskodela/portfolio_v1)
+- Structures collaboration around workspaces, semesters, and subject channels.
+- Brings chat and study tools into one shared experience.
+- Built with JavaScript.
 
-A responsive personal website that brings together my profile, academic background, selected work, and contact information.
+<a href="https://github.com/Prabhaskodela/Spirit"><img src="./badges/repository.svg" alt="View Spirit source code" /></a>
+&nbsp;
+<a href="https://spiritedworkspace.vercel.app/"><img src="./badges/live-site.svg" alt="Open Spirit live site" /></a>
 
-- Designed a custom car-themed welcome experience.
-- Organised profile and project information into a single web experience.
-- Used JavaScript for interactive page elements.
+</td>
+<td width="50%" valign="top">
 
-**Technology:** HTML, CSS, JavaScript.
+<h3><a href="https://github.com/Prabhaskodela/portfolio_v1">Personal Portfolio</a></h3>
 
-<p>
-  <a href="https://kodelasanthoshprabhasportfolio1.vercel.app/"><img src="./badges/live-site.svg" alt="Live portfolio" /></a>
-  &nbsp;
-  <a href="https://github.com/Prabhaskodela/portfolio_v1"><img src="./badges/repository.svg" alt="Source code" /></a>
-</p>
+A personal website presenting my background, projects, and development journey.
+
+- Features a custom car-themed welcome experience.
+- Showcases selected work and academic interests.
+- Built with HTML, CSS, and JavaScript.
+
+<a href="https://github.com/Prabhaskodela/portfolio_v1"><img src="./badges/repository.svg" alt="View portfolio source code" /></a>
+&nbsp;
+<a href="https://kodelasanthoshprabhasportfolio1.vercel.app/"><img src="./badges/live-site.svg" alt="Open portfolio live site" /></a>
+
+</td>
+</tr>
+</table>
 
 ## Education
 
 **B.Tech — Computer Science and Engineering**  
-**SRM AP** · Focus: AI and Future Technologies
+**SRM AP**  
+Focus: AI and Future Technologies
 
 ## Problem Solving
 
-I use coding challenges to practise programming fundamentals, logical thinking, and problem decomposition.
-
 <div align="center">
 
-<img src="https://leetcard.jacoblin.cool/SanthoshPrabhasKodela?theme=dark&font=JetBrains%20Mono&ext=heatmap" width="600" alt="LeetCode problem-solving activity" />
+<img src="https://leetcard.jacoblin.cool/SanthoshPrabhasKodela?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode profile and problem-solving activity" width="600" />
 
-<a href="https://leetcode.com/u/SanthoshPrabhasKodela/">Visit LeetCode profile</a>
+<a href="https://leetcode.com/u/SanthoshPrabhasKodela/">View my LeetCode profile</a>
 
 </div>
 
@@ -96,6 +93,6 @@ I use coding challenges to practise programming fundamentals, logical thinking, 
 
 <div align="center">
 
-**Interested in building useful products, collaborating with developers, and learning through real engineering work.**
+**Open to learning, collaboration, and opportunities to build useful software.**
 
 </div>
