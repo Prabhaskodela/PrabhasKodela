@@ -75,9 +75,8 @@ A personal website presenting my background, projects, and development journey.
 
 ## Education
 
-**B.Tech — Computer Science and Engineering**  
+**B.Tech — Computer Science and Engineering Specialization in AI & Future Technologies**  
 **SRM AP**  
-Focus: AI and Future Technologies
 
 ## Problem Solving
 
