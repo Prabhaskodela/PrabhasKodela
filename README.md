@@ -50,7 +50,7 @@ A web-based space designed to make class collaboration more organised.
 - Brings chat and study tools into one shared experience.
 - Built with JavaScript.
 
-<a href="https://github.com/Prabhaskodela/Spirit"><img src="./badges/repository.svg" alt="View Doomspace source code" /></a>
+<a href="https://github.com/Prabhaskodela/Doomspace"><img src="./badges/repository.svg" alt="View Doomspace source code" /></a>
 &nbsp;
 <a href="https://doomspace.vercel.app/"><img src="./badges/live-site.svg" alt="Open Doom Space live site" /></a>
 
