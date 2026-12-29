@@ -42,7 +42,7 @@ I enjoy turning ideas into working software. My current work centres on web deve
 <tr>
 <td width="50%" valign="top">
 
-<h3><a href="https://github.com/Prabhaskodela/Spirit">Doom Space — Collaborative Learning Workspace</a></h3>
+<h3><a href="https://github.com/Prabhaskodela/Doomspace">Doomspace</a></h3>
 
 A web-based space designed to make class collaboration more organised.
 
@@ -50,7 +50,7 @@ A web-based space designed to make class collaboration more organised.
 - Brings chat and study tools into one shared experience.
 - Built with JavaScript.
 
-<a href="https://github.com/Prabhaskodela/Spirit"><img src="./badges/repository.svg" alt="View Spirit source code" /></a>
+<a href="https://github.com/Prabhaskodela/Spirit"><img src="./badges/repository.svg" alt="View Doomspace source code" /></a>
 &nbsp;
 <a href="https://doomspace.vercel.app/"><img src="./badges/live-site.svg" alt="Open Doom Space live site" /></a>
 
