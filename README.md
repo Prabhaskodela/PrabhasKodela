@@ -44,15 +44,15 @@ I enjoy turning ideas into working software. My current work centres on web deve
 
 <h3><a href="https://github.com/Prabhaskodela/Doomspace">Doomspace</a></h3>
 
-A web-based space designed to make class collaboration more organised.
+A personal AI-powered workspace that brings AI assistance, projects, knowledge, planning and collaboration together.
 
-- Structures collaboration around workspaces, semesters, and subject channels.
-- Brings chat and study tools into one shared experience.
-- Built with JavaScript.
+- Includes an AI assistant powered by Groq and Google Gemini.
+- Organises tasks, notes, schedules, files and conversations in one workspace.
+- Built with JavaScript, Supabase and modern web technologies.
 
 <a href="https://github.com/Prabhaskodela/Doomspace"><img src="./badges/repository.svg" alt="View Doomspace source code" /></a>
 &nbsp;
-<a href="https://doomspace.vercel.app/"><img src="./badges/live-site.svg" alt="Open Doom Space live site" /></a>
+<a href="https://doomspace.vercel.app/"><img src="./badges/live-site.svg" alt="Open Doomspace live site" /></a>
 
 </td>
 <td width="50%" valign="top">
